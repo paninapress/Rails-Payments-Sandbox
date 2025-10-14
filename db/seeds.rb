@@ -7,3 +7,6 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+Merchant.find_or_create_by!(email: "owner@coffeequeens.test") do |m|
+  m.name = "Coffee Queens LLC"
+end

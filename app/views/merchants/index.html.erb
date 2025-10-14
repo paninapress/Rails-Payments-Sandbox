@@ -1,0 +1,11 @@
+<h1>Merchants</h1>
+
+<% if @merchants.any? %>
+  <ul>
+    <% @merchants.each do |m| %>
+      <li><%= m.name %> — <%= m.email %></li>
+    <% end %>
+  </ul>
+<% else %>
+  <p>No merchants yet.</p>
+<% end %>
